@@ -4,7 +4,7 @@
 
 **Free, useful tools for everyone.**
 
-🌐 [abhibots.com](https://abhibots.com) · 📚 [study.abhibots.com](https://study.abhibots.com) · ⚙️ [app.abhibots.com](https://app.abhibots.com)
+🌐 [abhibots.com](https://abhibots.com)
 
 </div>
 
