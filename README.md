@@ -1,29 +1,32 @@
-<div align="center">
+### Hi, I'm Abhiraj
 
-# AbhiBots
+I build backend systems and AI products, mostly in Python. Everything here is something I made and still run myself, on my own servers, with real users.
 
-**Free, useful tools for everyone.**
+Right now I'm looking for a remote backend / AI engineering role. Mail: araj80858@gmail.com
 
-🌐 [abhibots.com](https://abhibots.com)
-
-</div>
+**Stack I use daily:** Python (FastAPI, Flask), Node.js, PostgreSQL, Redis, Docker, Nginx, Telegram bots, Claude / Gemini / OpenAI APIs, MCP.
 
 ---
 
-### 📚 [Bharat Library](https://github.com/abhibotsx/bharat-library)
-*सर्वं ज्ञानं सर्वेभ्यः — All knowledge, for everyone.*
-
-An open library of India: the great texts in the original, verse by verse, with transliteration, meaning and audio.
-268 whole texts · 4,37,889 verses · 9 traditions. Open source — help fill the shelves.
-→ **[study.abhibots.com](https://study.abhibots.com)**
-
 ### 🧬 [SEED Protocol MCP](https://github.com/abhibotsx/seed-protocol-mcp)
-*Give your AI a soul, not just a system prompt.*
+One memory for your AI across Claude, ChatGPT, Cursor, Windsurf and VS Code. Your raw history stays on your machine.
+On the LoCoMo memory benchmark it scores 74.1, Mem0 scores 66.9 with the same model.
+`npx seed-protocol-mcp setup` · [seed.abhibots.com](https://seed.abhibots.com)
 
-Memories, corrections, daily logs and a knowledge base that follow you across Claude, Cursor, Windsurf and VS Code, through one MCP connector. Your raw history stays on your machine.
-`npx seed-protocol-mcp setup` → **[seed.abhibots.com](https://seed.abhibots.com)**
+### 🔌 [seed-plugin](https://github.com/abhibotsx/seed-plugin)
+The same memory as a plugin for Claude Code, Codex and Gemini CLI.
+
+### 🤖 [AgentsMaker](https://github.com/abhibotsx/agentsmaker)
+Make your own AI Telegram bot in a minute, no code. A manager bot spins up child bots with memory, RAG, voice replies and vision. FastAPI dashboard, Next.js web, Telegram Stars payments.
+Runs [@AgentsMakerBot](https://t.me/AgentsMakerBot).
+
+### 📚 [Bharat Library](https://github.com/abhibotsx/bharat-library)
+India's great texts in the original, verse by verse, with transliteration, meaning and audio. 268 texts, 4,37,889 verses.
+[study.abhibots.com](https://study.abhibots.com)
 
 ### 🕉️ [SutraCode](https://github.com/abhibotsx/SutraCode)
-*Write code in Sanskrit.*
+A side project: write Python and HTML in Sanskrit. 100+ keywords, Devanagari or Roman script, no dependencies.
 
-A transpiler for Python and HTML with 100+ Sanskrit keywords, in Devanagari or Roman letters, plus a small Vedic maths library and error messages in Sanskrit. Pure Python, no dependencies.
+---
+
+More of my live work: [abhibots.com](https://abhibots.com) (text-to-speech, AI video, bots) · [job.abhibots.com](https://job.abhibots.com)
